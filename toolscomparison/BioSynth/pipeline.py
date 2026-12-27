@@ -8,8 +8,8 @@ from biosynth.BioSynth import BioSynthApp
 from toolscomparison.helper import find_coding_location
 from toolscomparison.calculate_cai import load_and_calculate_cai
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = REPO_ROOT / "files"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = REPO_ROOT / "data"
 
 
 def run_biosynth(gene_dir, gene_name, pattern_file_name, codon_usage_file_name):
