@@ -10,8 +10,8 @@ from Bio.Data import CodonTable
 from toolscomparison.helper import find_coding_location
 from toolscomparison.calculate_cai import load_and_calculate_cai
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = REPO_ROOT / "files"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = REPO_ROOT / "data"
 COSMO_DIR = Path(__file__).resolve().parent
 COSMO_BINARY = COSMO_DIR / "cosmo0.9" / "cosmo"
 COSMO_ZIP = COSMO_DIR / "cosmo0.9.zip"
