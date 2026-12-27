@@ -21,9 +21,9 @@ Inputs live outside this directory, under `files/<gene_dir>/`:
 From the repo root:
 
 ```bash
-python toolscomparison/BioSynth/SAUR40.py
-python toolscomparison/DNAChisel/MYH9.py
-python toolscomparison/COSMO/SAUR11.py
+python manuscript_analysis/BioSynth/SAUR40.py
+python manuscript_analysis/DNAChisel/MYH9.py
+python manuscript_analysis/COSMO/SAUR11.py
 ```
 
 Each per-gene wrapper is a few lines calling its tool's `run_*` function with the right inputs. Results land under `toolscomparison/<Tool>/results/<gene_name>/` (the directory is wiped before each run).
@@ -33,7 +33,7 @@ Each per-gene wrapper is a few lines calling its tool's `run_*` function with th
 From the repo root:
 
 ```bash
-python toolscomparison/compare_tools.py
+python manuscript_analysis/compare_tools.py
 ```
 
 For every (gene, tool) pair this:
