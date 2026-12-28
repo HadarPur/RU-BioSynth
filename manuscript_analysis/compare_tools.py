@@ -7,9 +7,9 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from toolscomparison.BioSynth.pipeline import run_biosynth
-from toolscomparison.COSMO.pipeline import run_cosmo
-from toolscomparison.DNAChisel.pipeline import run_dnachisel
+from manuscript_analysis.BioSynth.pipeline import run_biosynth
+from manuscript_analysis.COSMO.pipeline import run_cosmo
+from manuscript_analysis.DNAChisel.pipeline import run_dnachisel
 
 GENES = [
     {
@@ -47,7 +47,7 @@ def chdir_to(path):
 
 
 def run_tool(tool_name, gene):
-    tool_dir = REPO_ROOT / "toolscomparison" / tool_name
+    tool_dir = REPO_ROOT / "manuscript_analysis" / tool_name
     with chdir_to(tool_dir):
         if tool_name == "BioSynth":
             return run_biosynth(
@@ -115,7 +115,7 @@ def main():
                 "status": "ok",
             })
 
-    out_file = REPO_ROOT / "toolscomparison" / "comparison_results.csv"
+    out_file = REPO_ROOT / "manuscript_analysis" / "comparison_results.csv"
     fieldnames = ["gene", "tool", "cai", "non_coding_substitutions", "all_patterns_removed", "status"]
     with out_file.open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

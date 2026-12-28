@@ -14,7 +14,7 @@ Runs BioSynth (`biosynth.BioSynth.BioSynthApp`) against the same input genes use
 From the repo root:
 
 ```bash
-python toolscomparison/BioSynth/SAUR40.py
+python manuscript_analysis/BioSynth/SAUR40.py
 ```
 
 The pipeline resolves inputs under `files/<gene_dir>/`:

@@ -202,9 +202,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-/toolscomparison/BioSynth/results/
-/toolscomparison/COSMO/results/
-/toolscomparison/DNAChisel/results/
-/toolscomparison/COSMO/__MACOSX/
-toolscomparison/COSMO/cosmo0.9/*
-/toolscomparison/COSMO/cosmo0.9/
+/manuscript_analysis/BioSynth/results/
+/manuscript_analysis/COSMO/results/
+/manuscript_analysis/DNAChisel/results/
+/manuscript_analysis/COSMO/__MACOSX/
+manuscript_analysis/COSMO/cosmo0.9/*
+/manuscript_analysis/COSMO/cosmo0.9/

@@ -13,7 +13,7 @@ Runs [DNAChisel](https://edinburgh-genome-foundry.github.io/DnaChisel/) against 
 From the repo root:
 
 ```bash
-python toolscomparison/DNAChisel/SAUR40.py
+python manuscript_analysis/DNAChisel/SAUR40.py
 ```
 
 The pipeline resolves inputs under `files/<gene_dir>/`:

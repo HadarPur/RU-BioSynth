@@ -5,8 +5,8 @@ from pathlib import Path
 
 from biosynth.BioSynth import BioSynthApp
 
-from toolscomparison.helper import find_coding_location
-from toolscomparison.calculate_cai import load_and_calculate_cai
+from manuscript_analysis.helper import find_coding_location
+from manuscript_analysis.calculate_cai import load_and_calculate_cai
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO_ROOT / "data"
