@@ -16,7 +16,7 @@ Runs [COSMO](https://www.cs.bgu.ac.il/~vaksler/COSMO/) against the same input ge
 From the repo root:
 
 ```bash
-python toolscomparison/COSMO/SAUR40.py
+python manuscript_analysis/COSMO/SAUR40.py
 ```
 
 The pipeline resolves inputs under `files/<gene_dir>/`:
